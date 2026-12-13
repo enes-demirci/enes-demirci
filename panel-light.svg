@@ -5,12 +5,12 @@
 
   <rect x="24" y="80" width="832" height="76" rx="4" fill="none" stroke="#d0d7de"/>
   <text x="40" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.5" fill="#8b949e">CONTRIBUTIONS</text>
-  <text x="40" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="40" font-weight="700" fill="#1b1f24">3291</text>
+  <text x="40" y="144" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="40" font-weight="700" fill="#1b1f24">3284</text>
 
   <text x="24" y="185" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="0.5" fill="#8b949e">MOMENTUM</text>
   <g transform="translate(24, 201)"><rect x="0" y="64" width="15.020408163265307" height="0" rx="1" fill="#8b949e" fill-opacity="0.5">
-      <animate attributeName="height" from="0" to="35.55555555555556" dur="0.35s" begin="0s" fill="freeze"/>
-      <animate attributeName="y" from="64" to="28.444444444444443" dur="0.35s" begin="0s" fill="freeze"/>
+      <animate attributeName="height" from="0" to="32.237037037037034" dur="0.35s" begin="0s" fill="freeze"/>
+      <animate attributeName="y" from="64" to="31.762962962962966" dur="0.35s" begin="0s" fill="freeze"/>
     </rect><rect x="17.02040816326531" y="64" width="15.020408163265307" height="0" rx="1" fill="#8b949e" fill-opacity="0.5">
       <animate attributeName="height" from="0" to="38.87407407407407" dur="0.35s" begin="0.015s" fill="freeze"/>
       <animate attributeName="y" from="64" to="25.125925925925927" dur="0.35s" begin="0.015s" fill="freeze"/>
@@ -117,8 +117,8 @@
       <animate attributeName="height" from="0" to="17.066666666666666" dur="0.35s" begin="0.525s" fill="freeze"/>
       <animate attributeName="y" from="64" to="46.93333333333334" dur="0.35s" begin="0.525s" fill="freeze"/>
     </rect><rect x="612.7346938775511" y="64" width="15.020408163265307" height="0" rx="1" fill="#8b949e" fill-opacity="0.5">
-      <animate attributeName="height" from="0" to="28.918518518518518" dur="0.35s" begin="0.54s" fill="freeze"/>
-      <animate attributeName="y" from="64" to="35.08148148148148" dur="0.35s" begin="0.54s" fill="freeze"/>
+      <animate attributeName="height" from="0" to="28.444444444444443" dur="0.35s" begin="0.54s" fill="freeze"/>
+      <animate attributeName="y" from="64" to="35.55555555555556" dur="0.35s" begin="0.54s" fill="freeze"/>
     </rect><rect x="629.7551020408164" y="64" width="15.020408163265307" height="0" rx="1" fill="#8b949e" fill-opacity="0.5">
       <animate attributeName="height" from="0" to="27.022222222222222" dur="0.35s" begin="0.5549999999999999s" fill="freeze"/>
       <animate attributeName="y" from="64" to="36.977777777777774" dur="0.35s" begin="0.5549999999999999s" fill="freeze"/>
